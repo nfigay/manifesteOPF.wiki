@@ -54,10 +54,9 @@ Les équipes pluri-disciplinaires à prendre en compte ...
       
 Les diverses disciplines requises ...
        
-*** Divers membres d'une équipe Open People Factory
+Divers membres d'une équipe Open People Factory
 
 Les divers membres des équipes Open People Factory ...
-       
        
             
 ### Contexte socio-économico-technologiques
