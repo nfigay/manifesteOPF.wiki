@@ -1,4 +1,4 @@
-###  manifeste
+###  Manifeste
 
 Un **manifeste** est un texte public exprimant des idées, des intentions, ou des revendications d'un individu ou d'un groupe, souvent dans un but de transformation ou de réforme sociale, politique ou culturelle. Il s'agit d'une déclaration publique visant à attirer l'attention sur une cause, mobiliser des adhérents, ou provoquer un changement.
      
