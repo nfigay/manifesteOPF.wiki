@@ -2,7 +2,7 @@
 
 Un **manifeste** est un texte public exprimant des idées, des intentions, ou des revendications d'un individu ou d'un groupe, souvent dans un but de transformation ou de réforme sociale, politique ou culturelle. Il s'agit d'une déclaration publique visant à attirer l'attention sur une cause, mobiliser des adhérents, ou provoquer un changement.
      
-Le manifeste d'Open People Factory aborde la nécessité de repenser les organisations, souvent inadaptées au **contexte socio-économique et technologique actuel**. Face à la **complexité digitale**, aux **incertitudes socio-économiques** et aux** disruptions environnementales**, il plaide pour la transition vers une **organisation socio-technique résiliente** et **antifragile**.
+Le manifeste d'Open People Factory aborde la nécessité de repenser les organisations, souvent inadaptées au **contexte socio-économique et technologique actuel**. Face à la **complexité digitale**, aux **incertitudes socio-économiques** et aux **disruptions environnementales**, il plaide pour la transition vers une **organisation socio-technique résiliente** et **antifragile**.
 
 Cette nouvelle forme d'organisation est capable de s'adapter aux chocs et aux crises, de tirer parti des incertitudes pour se renforcer, et de mieux répondre aux défis contemporains par une approche plus **agile**, **flexible** et **durable**.
 
