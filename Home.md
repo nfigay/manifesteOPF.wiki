@@ -32,4 +32,6 @@ Enfin, vision harmonisée commune et compréhension partagée basées sur des mo
 # Dictionnaire du manifeste OPF
 
 Un dictionnaire interactif avec la carte du Manifeste OPF a été produit.
-Toutes les définitions utilisées sont également présentes dans le Wiki.
+Toutes les définitions utilisées sont également présentes dans ce Wiki.
+
+- [Dictionnaire](./dictionnaire)
