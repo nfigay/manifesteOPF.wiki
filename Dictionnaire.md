@@ -98,7 +98,7 @@ Notre écosystème de services d’experts s’adresse à une clientèle diversi
      
 ### Interpreunariat
     
-Un **interpreneur** est un individu qui combine les compétences et l'esprit d'initiative d'un entrepreneur avec un engagement envers les >causes sociales ou environnementales.
+Un **interpreneur** est un individu qui combine les compétences et l'esprit d'initiative d'un entrepreneur avec un engagement envers les causes sociales ou environnementales.
 
 Contrairement à un **entrepreneur traditionnel**,dont l'objectif principal est souvent la création de valeur économique et la **croissance** d'une entreprise, l'interpreneur se concentre sur la résolution de problèmes sociétaux ou environnementaux tout en générant un impact positif.
 
