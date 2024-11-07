@@ -15,7 +15,7 @@ Ces piliers sont interconnectés à travers des actions intégrées, qu'elles so
 ### Modélisation formelle
 La **modélisation formelle** joue un rôle crucial en fournissant des représentations structurées qui facilitent la **vision harmonisée** de l'ensemble des processus et systèmes. Cela permet de créer une **compréhension partagée** parmi tous les membres de l'organisation, assurant ainsi que les actions menées sont alignées avec les objectifs communs et renforcent l'efficacité globale.
 
-En intégrant ces éléments, l'organisation peut non seulement optimiser **la gestion des connaissances** pour une meilleure **coordination** entre les technologies et les processus humains, mais aussi stimuler **esprit d'initiative **qui favorise l'innovation et l'adaptabilité face aux défis, tout en assurant une résilience et une antifragilité accrues.
+En intégrant ces éléments, l'organisation peut non seulement optimiser **la gestion des connaissances** pour une meilleure **coordination** entre les technologies et les processus humains, mais aussi stimuler **esprit d'initiative** qui favorise l'innovation et l'adaptabilité face aux défis, tout en assurant une résilience et une antifragilité accrues.
       
 ### Communication hommes-machines
 
