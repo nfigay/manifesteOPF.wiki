@@ -29,7 +29,7 @@ Enfin, vision harmonisée commune et compréhension partagée basées sur des mo
 <img width="764" alt="image" src="https://github.com/user-attachments/assets/3b7438fa-b2d1-4ffc-bb20-863931f00074">
 
 
-# dictionnaire
+# Dictionnaire du manifeste OPF
 
 Un dictionnaire interactif avec la carte du Manifeste OPF a été produit.
 Toutes les définitions utilisées sont également présentes dans le Wiki.
