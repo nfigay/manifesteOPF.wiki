@@ -211,30 +211,25 @@ Le savoir-être englobe des traits comme la capacité à communiquer efficacemen
 
 En somme, il s'agit des attitudes et comportements qui favorisent une interaction harmonieuse et productive avec les autres.
 
-# Rigidité et Adaptabilité        
-      
+# Rigidité et Adaptabilité         
 
-**Rigidité(l'existant à changer) **: Ce terme caractérise un état mental et comportemental marqué par la résistance au changement, le conformisme, la peur de l'incertitude et une <vision figée des processus et des rôles.
+**Rigidité(l'existant à changer)** : Ce terme caractérise un état mental et comportemental marqué par la résistance au changement, le conformisme, la peur de l'incertitude et une <vision figée des processus et des rôles.
 
 Dans cet état, les individus et les organisations sont vulnérables aux perturbations externes car ils manquent de flexibilité, d'adaptabilité et de résilience face aux bouleversements.
 
-**Adaptabilité ou Agilité Antifragile(la cible à atteindre) **: Ce terme combine deux concepts : l'agilité, qui décrit la capacité à réagir rapidement et efficacement aux changements, et l'antifragilité, qui va au-delà de la simple résilience.
+**Adaptabilité ou Agilité Antifragile(la cible à atteindre) ** : Ce terme combine deux concepts : l'agilité, qui décrit la capacité à réagir rapidement et efficacement aux changements, et l'antifragilité, qui va au-delà de la simple résilience.
 
 Une organisation ou un individu antifragile non seulement résiste aux chocs, mais en tire parti< pour se renforcer et grandir. Ici, le savoir-être  se traduit par l'adaptabilité, la collaboration et la gestion des émotions, tandis que le mindset de croissance alimente l'innovation< et l'apprentissage dans l'incertitude.
           
-### Savoir non opérationnalisé (l'existant à changer)
-            
-De nombreuses organisations accumulent des connaissances théoriques, mais celles-ci restent souvent inexploitées. Elles sont documentées, partagées entre experts, mais peu accessibles aux praticiens. Cette déconnexion ralentit l'innovation et l'adaptation, limitant l'efficacité et la résilience organisationnelles.
+** Savoir non opérationnalisé (l'existant à changer)** : De nombreuses organisations accumulent des connaissances théoriques, mais celles-ci restent souvent inexploitées. Elles sont documentées, partagées entre experts, mais peu accessibles aux praticiens. Cette déconnexion ralentit l'innovation et l'adaptation, limitant l'efficacité et la résilience organisationnelles.
 
-### ** Savoir opérationnalisé</span></strong> (la cible à atteindre)**
-
-Dans une organisation résiliente, le savoir devient savoir-faire, c'est-à-dire des compétences appliquées. L'accès à la connaissance est facilité, les formations orientées vers l'action et les pratiques constamment mises à jour. Cela rend les équipes autonomes et capables de s'adapter, renforçant l'organisation face aux environnements changeants.
+** Savoir opérationnalisé (la cible à atteindre)** : Dans une organisation résiliente, le savoir devient savoir-faire, c'est-à-dire des compétences appliquées. L'accès à la connaissance est facilité, les formations orientées vers l'action et les pratiques constamment mises à jour. Cela rend les équipes autonomes et capables de s'adapter, renforçant l'organisation face aux environnements changeants.
         
 ### Operationalisation
           
 **L'opérionnalisation du savoir ** permet de développer le savoir-faire.
           
-C'est un levier fondamental</span> pour transformer la théorie en pratique efficace.
+C'est un levier fondamental pour transformer la théorie en pratique efficace.
 
 Dans un contexte chaotique et complexe, un changement de comportement s'impose pour permettre à l'organisation de mieux naviguer à travers l'incertitude.
           
@@ -244,7 +239,9 @@ Cela implique de rendre les connaissances non seulement accessibles, mais direct
           
 En opérationnalisant le savoir, l'organisation se dote de moyens concrets pour réagir de manière proactive aux défis émergents, tout en renforçant sa capacité à innover et à s’adapter dans un environnement en perpétuelle évolution.
 
- **Individualisme(situation actuelle à changer)** : Dans de nombreuses organisations, l'individualisme prédomine. Les connaissances sont souvent centralisées chez certaines personnes et partagées de manière limitée. Ce manque de collaboration freine la circulation du savoir, isole les compétences et rend l'organisation plus vulnérable aux imprévus. Cette fragmentation empêche une utilisation optimale des ressources et des talents.
+### Individualisme versus collectif
+
+**Individualisme(situation actuelle à changer)** : Dans de nombreuses organisations, l'individualisme prédomine. Les connaissances sont souvent centralisées chez certaines personnes et partagées de manière limitée. Ce manque de collaboration freine la circulation du savoir, isole les compétences et rend l'organisation plus vulnérable aux imprévus. Cette fragmentation empêche une utilisation optimale des ressources et des talents.
       
 **Collectif (cible à atteindre)** : Une organisation résiliente et antifragile valorise le collectif. Le partage des connaissances est fluide, transparent et accessible à tous. Chaque membre contribue à l'enrichissement du savoir commun, ce qui favorise la solidarité et renforce la capacité de l'organisation à s'adapter et à innover ensemble. Le collectif devient la clé d'une performance durable.
 
@@ -256,13 +253,15 @@ Le partage de la connaissance permet d'optimiser l'utilisation des ressources in
           
 Il peut se manifester par divers moyens tels que les réunions, les plateformes de collaboration, les >documents partagés, et les formations, et il est essentiel pour renforcer la cohésion et la performance organisationnelle.
 
+### savoir tacite vs explicité
+
 **Savoir tacite</span></strong>(situation actuelle à changer)** : Aujourd'hui, une grande partie du savoir dans les organisations reste tacite, c'est-à-dire non formalisé et détenu de manière informelle par les individus. Ce savoir, difficile à transmettre, limite la collaboration et crée une dépendance vis-à-vis de certaines personnes clés. Le manque de formalisation empêche sa diffusion à grande échelle et réduit la résilience organisationnelle.
         
-**Savoir explicité</span></strong> (situation cible à atteindre)** : Dans une organisation résiliente, le savoir tacite est transformé en savoir explicité, formalisé et accessible à tous. Ce processus de mise en commun permet de capitaliser sur l'expérience de chacun, tout en facilitant le partage et la transmission des compétences. Le savoir devient une ressource collective, renforçant la capacité d'adaptation et l'innovation au sein de l'organisation.
+**Savoir explicité (situation cible à atteindre)** : Dans une organisation résiliente, le savoir tacite est transformé en savoir explicité, formalisé et accessible à tous. Ce processus de mise en commun permet de capitaliser sur l'expérience de chacun, tout en facilitant le partage et la transmission des compétences. Le savoir devient une ressource collective, renforçant la capacité d'adaptation et l'innovation au sein de l'organisation.
      
 ### Patrimoine de la connaissance
 
-Le** patrimoine de connaissance ** désigne l'ensemble des connaissances, savoir-faire, informations et compétences accumulés et préservés au sein d'une organisation, d'une communauté ou d'une société.
+Le **patrimoine de connaissance** désigne l'ensemble des connaissances, savoir-faire, informations et compétences accumulés et préservés au sein d'une organisation, d'une communauté ou d'une société.
           
 Il comprend à la fois les connaissances explicites, telles que les documents, les bases de données et les publications, et les connaissances tacites, qui incluent les expériences, les pratiques et les compétences informelles des individus.
           
@@ -272,22 +271,21 @@ La gestion efficace de ce patrimoine permet de préserver et de transmettre les 
 
 ### Gestion de la connaissane
 
-La **gestion de la connaissance **se réfère à l'ensemble des pratiques, processus et outils visant à identifier, capturer ,organiser , partager et utiliser les connaissances au sein d'une organisation ou d'une communauté.
+La **gestion de la connaissance ** se réfère à l'ensemble des pratiques, processus et outils visant à identifier, capturer ,organiser , partager et utiliser les connaissances au sein d'une organisation ou d'une communauté.
 
 Elle implique la mise en place de stratégies pour tirer parti de l'expertise, des expériences et des informations disponibles, dans le but d'améliorer la prise de décision, d'optimiser l'efficacité opérationnelle et de favoriser l'innovation.
 
 La gestion de la connaissance cherche à maximiser la valeur des connaissances collectives en facilitant leur accessibilité et leur application.
 
-
 ### Données silotées-connectées
 
-**Données Silotées(l'existant à changer) **: Ce terme décrit une situation où les données sont fragmentées, inaccessibles et isolées au sein de différents départements ou systèmes.
+**Données Silotées(l'existant à changer)** : Ce terme décrit une situation où les données sont fragmentées, inaccessibles et isolées au sein de différents départements ou systèmes.
 
 Les données silotées créent desbarrières à la prise de décision, entraînent des décisions incohérenteset rendent l’organisation vulnérable aux perturbations, car les informations ne circulent pas librement ni de manière intégrée.
 
 Cela limite l'agilité et la résilience, empêchant les équipes de s'adapter rapidement à l'incertitude.
 
-**Données Connectées(la cible à atteindre)**: Ce terme décrit une situation où les données sont interconnectées, accessibles et intégrées de manière fluide dans l'organisation.
+**Données Connectées(la cible à atteindre)** : Ce terme décrit une situation où les données sont interconnectées, accessibles et intégrées de manière fluide dans l'organisation.
 
 Les données connectées permettent une prise de décision plus informée, rapide et cohérente dans des environnements complexes.
 
@@ -305,7 +303,7 @@ La gestion des données dans l'architecture d'entreprise vise à assurer leur in
 
 ###  Contexte fragmenté versus ancré
 
-**Contextes Fragmentés (l'existant à changer) **: Ce terme décrit une situation où les décisions et les comportements sont pris ou adoptés sans une vue d’ensemble claire du contexte global.
+**Contextes Fragmentés (l'existant à changer)** : Ce terme décrit une situation où les décisions et les comportements sont pris ou adoptés sans une vue d’ensemble claire du contexte global.
 
 Les contextes fragmentés se caractérisent par une compréhension partielle ou incohérente des environnements internes et externes, ce qui entraîne une mauvaise coordination, des décisions isolées et desréponses inefficaces</span> face aux événements perturbateurs.
 
@@ -349,7 +347,6 @@ Dans le cadre de l'architecture d'entreprise, la sémantique< se réfère à l'�
 Elle concerne la précision et la clarté des définitions des éléments architecturaux, tels que les processus métier, les systèmes d'information et les structures organisationnelles, afin d'assurer une compréhension commune et cohérente au sein de l'organisation.
 
 La sémantique joue un rôle crucial dans l'établissement d'un langage partagé et dans la création de modèles et de représentations qui facilitent l'analyse, la communication et la gestion efficace des ressources et des informations dans l'architecture d'entreprise.
-
 
 ### L'architecture d'entreprise
 
